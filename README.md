@@ -2,6 +2,18 @@
 
 A collection of hands-on cybersecurity exercises completed while developing practical Linux, networking, Python, Bash, and security investigation skills.
 
+## Objective
+
+Build and document practical defensive cybersecurity skills through repeatable learning exercises, investigation reports, command-line evidence, and a capstone triage tool.
+
+## Environment
+
+Exercises were performed in a Debian-based Linux environment running through ChromeOS Crostini. Tools include Linux, Bash, Python, Git, GitHub, grep, awk, sort, uniq, ip, ss, ping, curl, and SHA-256.
+
+## Commands & Evidence
+
+Individual exercise folders contain supporting scripts, sample data, and investigation notes. The collection includes Linux security checks, network analysis, security-log analysis, phishing and vulnerability triage, automation exercises, and a Bash incident-response capstone.
+
 ## Projects and Exercises
 
 ### Linux Security
@@ -48,10 +60,18 @@ The Day 14 capstone is a Bash-based Linux incident response triage tool. It coll
 - ip, ss, ping, curl
 - SHA-256
 
-## Learning Environment
+## Environment Details
 
 Exercises were performed in a Debian-based Linux environment running through ChromeOS Crostini.
 
-## Disclaimer
+## Findings
 
-All exercises are for educational purposes. Simulated logs and training data are used where applicable. Findings represent practice investigations and should not be interpreted as confirmed real-world attacks.
+The repository records completed exercises across Linux security, network analysis, security monitoring, phishing, vulnerability triage, and automation. The Day 14 capstone is a Bash-based Linux incident-response triage tool that collects system information and hashes collected evidence.
+
+## Limitations
+
+All exercises are educational. Simulated logs and training data are used where applicable. Findings represent practice investigations and should not be interpreted as confirmed real-world attacks.
+
+## Portfolio Link
+
+[View the Leonard Apacanis Cybersecurity Portfolio](https://leonapacanis725-web.github.io/leonard-portfolio/) for the project overview and related investigation write-ups.
